@@ -1,0 +1,30 @@
+# Core web application framework
+streamlit>=1.35.0
+
+# AI / Deep Learning
+tensorflow>=2.16.0
+
+# Image processing & numerical computation
+opencv-python>=4.9.0
+Pillow>=10.3.0
+numpy>=1.26.0,<3.0.0
+
+# Visualization & tabular data
+plotly>=5.22.0
+matplotlib>=3.8.0
+pandas>=2.2.0
+
+# Model evaluation metrics
+scikit-learn>=1.4.0
+
+# Preliminary PDF report generation
+reportlab>=4.2.0
+
+# Automated testing
+pytest>=8.2.0
+
+# Offline local RAG Brain Knowledge Assistant
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0

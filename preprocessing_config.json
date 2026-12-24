@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-23T12:32:40",
+  "source_type": "extracted_directory_read_only",
+  "source_path": "C:\\Users\\uppud\\Downloads\\Mars-Shot-X-Dataset--main\\Mars-Shot-X-Dataset--main\\Training",
+  "original_dataset_modified": false,
+  "confirmed_findings": {
+    "total_images": 5712,
+    "readable_images": 5712,
+    "corrupted_images": 0,
+    "unsupported_non_image_files": 0,
+    "empty_folders": [],
+    "formats": {
+      ".jpg": 5712
+    },
+    "category_counts": {
+      "glioma": 1321,
+      "meningioma": 1339,
+      "notumor": 1595,
+      "pituitary": 1457
+    },
+    "splits_detected": {
+      "train": 5712
+    },
+    "imbalance_ratio_max_min": 1.207,
+    "unique_dimensions_count": 382,
+    "width_range": [
+      150,
+      1920
+    ],
+    "height_range": [
+      168,
+      1446
+    ],
+    "top_10_sizes": [
+      {
+        "width": 512,
+        "height": 512,
+        "count": 3955
+      },
+      {
+        "width": 225,
+        "height": 225,
+        "count": 268
+      },
+      {
+        "width": 630,
+        "height": 630,
+        "count": 77
+      },
+      {
+        "width": 236,
+        "height": 236,
+        "count": 53
+      },
+      {
+        "width": 201,
+        "height": 251,
+        "count": 43
+      },
+      {
+        "width": 228,
+        "height": 221,
+        "count": 38
+      },
+      {
+        "width": 300,
+        "height": 168,
+        "count": 38
+      },
+      {
+        "width": 442,
+        "height": 442,
+        "count": 37
+      },
+      {
+        "width": 150,
+        "height": 198,
+        "count": 36
+      },
+      {
+        "width": 232,
+        "height": 217,
+        "count": 35
+      }
+    ],
+    "pil_color_modes": {
+      "L": 2472,
+      "P": 1,
+      "RGB": 3236,
+      "RGBA": 3
+    },
+    "channel_counts": {
+      "1": 2473,
+      "3": 3236,
+      "4": 3
+    },
+    "exact_byte_duplicates": {
+      "duplicate_group_count": 148,
+      "extra_duplicate_count": 191,
+      "extra_duplicates_by_category": {
+        "meningioma": 6,
+        "notumor": 173,
+        "pituitary": 12
+      },
+      "cross_split_group_count": 0,
+      "cross_class_group_count": 0,
+      "sample_cross_split": [],
+      "sample_cross_class": [],
+      "sample_groups": [
+        [
+          "meningioma/Tr-me_0175.jpg",
+          "meningioma/Tr-me_0281.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0176.jpg",
+          "meningioma/Tr-me_0211.jpg",
+          "meningioma/Tr-me_0366.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0227.jpg",
+          "meningioma/Tr-me_0238.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0249.jpg",
+          "meningioma/Tr-me_0251.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0616.jpg",
+          "meningioma/Tr-me_0617.jpg"
+        ],
+        [
+          "notumor/Tr-no_0011.jpg",
+          "notumor/Tr-no_0012.jpg",
+          "notumor/Tr-no_0024.jpg"
+        ],
+        [
+          "notumor/Tr-no_0013.jpg",
+          "notumor/Tr-no_0014.jpg",
+          "notumor/Tr-no_1055.jpg"
+        ],
+        [
+          "notumor/Tr-no_0015.jpg",
+          "notumor/Tr-no_1056.jpg"
+        ],
+        [
+          "notumor/Tr-no_0016.jpg",
+          "notumor/Tr-no_1057.jpg"
+        ],
+        [
+          "notumor/Tr-no_0017.jpg",
+          "notumor/Tr-no_1058.jpg"
+        ]
+      ]
+    },
+    "pixel_identical_duplicates": {
+      "duplicate_group_count": 155,
+      "extra_duplicate_count": 207,
+      "extra_duplicates_by_category": {
+        "meningioma": 6,
+        "notumor": 189,
+        "pituitary": 12
+      },
+      "cross_split_group_count": 0,
+      "cross_class_group_count": 0,
+      "sample_cross_split": [],
+      "sample_cross_class": [],
+      "sample_groups": [
+        [
+          "meningioma/Tr-me_0175.jpg",
+          "meningioma/Tr-me_0281.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0176.jpg",
+          "meningioma/Tr-me_0211.jpg",
+          "meningioma/Tr-me_0366.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0227.jpg",
+          "meningioma/Tr-me_0238.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0249.jpg",
+          "meningioma/Tr-me_0251.jpg"
+        ],
+        [
+          "meningioma/Tr-me_0616.jpg",
+          "meningioma/Tr-me_0617.jpg"
+        ],
+        [
+          "notumor/Tr-no_0011.jpg",
+          "notumor/Tr-no_0012.jpg",
+          "notumor/Tr-no_0024.jpg",
+          "notumor/Tr-no_0231.jpg"
+        ],
+        [
+          "notumor/Tr-no_0013.jpg",
+          "notumor/Tr-no_0014.jpg",
+          "notumor/Tr-no_1055.jpg"
+        ],
+        [
+          "notumor/Tr-no_0015.jpg",
+          "notumor/Tr-no_1056.jpg"
+        ],
+        [
+          "notumor/Tr-no_0016.jpg",
+          "notumor/Tr-no_1057.jpg"
+        ],
+        [
+          "notumor/Tr-no_0017.jpg",
+          "notumor/Tr-no_1058.jpg"
+        ]
+      ]
+    },
+    "unique_images_after_pixel_dedup": 5505
+  },
+  "recommended_input_size": [
+    224,
+    224
+  ],
+  "colour_channel_handling": {
+    "target_mode": "RGB",
+    "target_channels": 3,
+    "rationale": "Dataset mixes L (1ch), P (1ch), RGB (3ch), and RGBA (4ch). Convert all images to RGB before resizing for consistent tensor shape and transfer learning compatibility."
+  },
+  "normalization_recommendation": {
+    "strategy": "Match selected backbone in Phase 3 (e.g., [0.0, 1.0] scaling for custom CNN or keras.applications.<backbone>.preprocess_input for pretrained backbones).",
+    "fit_on": "training_split_only_if_using_dataset_statistics"
+  },
+  "data_augmentation_recommendations": {
+    "apply_to": "training_split_only",
+    "horizontal_flip": "Optional/cautious (test impact; some anatomical asymmetry may matter).",
+    "rotation_degrees": [
+      -10,
+      10
+    ],
+    "zoom_range": 0.08,
+    "width_height_shift_fraction": 0.05,
+    "brightness_contrast_jitter": "Mild (e.g., +/-10%) to handle scanner/intensity variation.",
+    "avoid": [
+      "Aggressive vertical flips or extreme rotations (unrealistic brain MRI orientations).",
+      "Applying random augmentation to validation or test splits."
+    ]
+  },
+  "random_seed": 42,
+  "recommended_split": {
+    "strategy": "deduplicate_then_stratified_split",
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "stratified": true,
+    "random_seed": 42,
+    "split_executed_in_phase_2": false,
+    "approx_counts_after_pixel_dedup": {
+      "unique_pool": 5505,
+      "train": 3853,
+      "validation": 826,
+      "test": 826
+    },
+    "data_leakage_prevention": [
+      "Deduplicate exact and pixel-identical images via a manifest CSV before splitting (keep originals untouched).",
+      "Use stratified sampling so all four classes maintain proportional representation across train, validation, and test.",
+      "Fit augmentation only on the training split; never augment validation or test splits.",
+      "Warning: Patient IDs are not encoded in the folder structure, so same-patient near-duplicate slices cannot be guaranteed disjoint without external metadata."
+    ]
+  },
+  "class_names_sorted": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "limitations_and_assumptions": [
+    "Assumes folder labels correspond to confirmed image-level categories provided by the hackathon.",
+    "No patient IDs exist in folder metadata; near-duplicate/same-patient slice leakage cannot be ruled out solely from filenames or SHA-256 hashes.",
+    "Does not provide slice-level tumour localization, segmentation masks, or clinical diagnosis.",
+    "Outputs are strictly decision-support information; final interpretation requires a qualified radiologist."
+  ]
+}

@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Datasets, trained models, reports, and local app data (keep folder placeholders)
+dataset/*
+!dataset/.gitkeep
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+app_data/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store

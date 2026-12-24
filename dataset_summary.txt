@@ -1,0 +1,107 @@
+NEUROVISION AI - PHASE 2 DATASET INSPECTION SUMMARY
+================================================================
+Generated at : 2026-12-23T12:32:40
+Source type  : extracted_directory_read_only
+Dataset path : C:\Users\uppud\Downloads\Mars-Shot-X-Dataset--main\Mars-Shot-X-Dataset--main\Training
+Random seed  : 42
+
+1. CONFIRMED FOLDER STRUCTURE
+--------------------------------------------
+Training/ (5712 files)
+├── glioma/ (1321 files)
+│   └── [1321 files: 1321 .jpg]
+├── meningioma/ (1339 files)
+│   └── [1339 files: 1339 .jpg]
+├── notumor/ (1595 files)
+│   └── [1595 files: 1595 .jpg]
+└── pituitary/ (1457 files)
+    └── [1457 files: 1457 .jpg]
+
+Empty folders found          : 0
+Missing expected categories  : None
+Unexpected category folders  : None
+Existing train split detected: True
+Existing val split detected  : False
+Existing test split detected : False
+
+2. FILE & FORMAT SUMMARY
+--------------------------------------------
+Total image files discovered : 5712
+Readable image files         : 5712
+Corrupted/unreadable images  : 0
+Unsupported/non-image files  : 0
+Total image data size        : 126.31 MB
+Image extensions found       : {'.jpg': 5712}
+
+3. CLASS-WISE IMAGE COUNTS (READABLE IMAGES)
+--------------------------------------------
+- glioma: 1321 (23.13%)
+- meningioma: 1339 (23.44%)
+- notumor: 1595 (27.92%)
+- pituitary: 1457 (25.51%)
+Total readable images: 5712
+Imbalance ratio (max/min): 1.207
+Imbalance assessment: Mild/low imbalance (max/min <= 1.25). Still report per-class precision, recall, and F1 score.
+
+Breakdown by (split, category):
+  - train / glioma: 1321
+  - train / meningioma: 1339
+  - train / notumor: 1595
+  - train / pituitary: 1457
+
+4. IMAGE DIMENSIONS & COLOR CHANNELS
+--------------------------------------------
+Unique (width, height) pairs : 382
+Width range                  : 150 to 1920
+Height range                 : 168 to 1446
+Top 10 image sizes           : [((512, 512), 3955), ((225, 225), 268), ((630, 630), 77), ((236, 236), 53), ((201, 251), 43), ((228, 221), 38), ((300, 168), 38), ((442, 442), 37), ((150, 198), 36), ((232, 217), 35)]
+PIL color modes              : {'L': 2472, 'P': 1, 'RGB': 3236, 'RGBA': 3}
+Channel counts               : {1: 2473, 3: 3236, 4: 3}
+
+5. CORRUPTED IMAGE FINDINGS
+--------------------------------------------
+Corrupted / unreadable images: 0
+
+6. DUPLICATE IMAGE FINDINGS
+--------------------------------------------
+Exact byte duplicate groups (SHA-256) : 148
+Extra exact byte duplicate files      : 191
+Exact extra duplicates by category    : {'meningioma': 6, 'notumor': 173, 'pituitary': 12}
+Exact cross-split duplicate groups    : 0
+Exact cross-class duplicate groups    : 0
+Pixel-identical duplicate groups      : 155
+Extra pixel-identical duplicate files : 207
+Pixel extra duplicates by category    : {'meningioma': 6, 'notumor': 189, 'pituitary': 12}
+Pixel cross-split duplicate groups    : 0
+Pixel cross-class duplicate groups    : 0
+Unique readable images (pixel dedup)  : 5505
+Sample exact duplicate groups (first 10):
+  - ['meningioma/Tr-me_0175.jpg', 'meningioma/Tr-me_0281.jpg']
+  - ['meningioma/Tr-me_0176.jpg', 'meningioma/Tr-me_0211.jpg', 'meningioma/Tr-me_0366.jpg']
+  - ['meningioma/Tr-me_0227.jpg', 'meningioma/Tr-me_0238.jpg']
+  - ['meningioma/Tr-me_0249.jpg', 'meningioma/Tr-me_0251.jpg']
+  - ['meningioma/Tr-me_0616.jpg', 'meningioma/Tr-me_0617.jpg']
+  - ['notumor/Tr-no_0011.jpg', 'notumor/Tr-no_0012.jpg', 'notumor/Tr-no_0024.jpg']
+  - ['notumor/Tr-no_0013.jpg', 'notumor/Tr-no_0014.jpg', 'notumor/Tr-no_1055.jpg']
+  - ['notumor/Tr-no_0015.jpg', 'notumor/Tr-no_1056.jpg']
+  - ['notumor/Tr-no_0016.jpg', 'notumor/Tr-no_1057.jpg']
+  - ['notumor/Tr-no_0017.jpg', 'notumor/Tr-no_1058.jpg']
+
+7. RECOMMENDED TRAIN / VALIDATION / TEST SPLIT (NOT EXECUTED)
+--------------------------------------------
+Strategy: Deduplicate pixel-identical images via a manifest first, then apply
+a reproducible stratified 70% / 15% / 15% split (random_seed=42).
+Approx counts from 5505 unique images: train=3853, val=826, test=826.
+
+8. DATASET LIMITATIONS & MEDICAL AI DISCLAIMERS
+--------------------------------------------
+- Confirmed: Folder structure provides image-level category labels only; no separate
+  Validation or Testing folder, patient IDs, bounding boxes, masks, or radiologist
+  reports were found in this directory.
+- Limitation (Patient Leakage): Without patient IDs, multiple slices from the same
+  patient may exist across the dataset and cannot be guaranteed disjoint across splits.
+- Limitation (Artifacts): Sample inspection revealed variable black crop borders,
+  mixed MRI planes/sequences, and occasional corner marker text (e.g., Tr-no_1385.jpg).
+- Medical AI Disclaimer: Supports image-level classification research only—NOT
+  slice-level tumour localization or clinical diagnosis. Predictions are decision-support
+  signals only; a qualified radiologist must make the final interpretation.
