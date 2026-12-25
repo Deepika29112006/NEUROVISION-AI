@@ -22,6 +22,7 @@ dataset/*
 !dataset/.gitkeep
 models/*
 !models/.gitkeep
+!models/efficientnet_b0_baseline_best.keras
 reports/*
 !reports/.gitkeep
 app_data/
