@@ -32,9 +32,8 @@ import streamlit.components.v1 as components
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 THREE_JS_PATH = PROJECT_ROOT / "assets" / "three.min.js"
 STATIC_DIR = PROJECT_ROOT / "static"
-STATIC_THREE_JS_PATH = STATIC_DIR / "three.min.js"
-STATIC_THREE_JS_URL = "/app/static/three.min.js"
-
+STATIC_THREE_JS_PATH = STATIC_DIR / "three-new.min.js"
+STATIC_THREE_JS_URL = "/app/static/three-new.min.js"
 BRAIN_3D_DISCLAIMER = (
     "Educational 3D Brain Visualization — Stylized anatomical mesh only; "
     "NOT a patient-specific 3D reconstruction or 3D tumour localization. "
