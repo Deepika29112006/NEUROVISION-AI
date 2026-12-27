@@ -135,7 +135,7 @@ def _build_brain_3d_html_cached(
     three_js_mtime: float,
     marker_key: str = "",
     frameless: bool = False,
-    embed_inline: bool = False,
+    embed_inline: bool = True,
 ) -> str:
     """Build and cache the fully self-contained offline Three.js HTML page."""
     if not embed_inline and _ensure_static_three_js(THREE_JS_PATH):
@@ -1113,7 +1113,7 @@ def build_brain_3d_html(
     show_caption: bool = True,
     predicted_class: str | None = None,
     frameless: bool = False,
-    embed_inline: bool = False,
+    embed_inline: bool = True,
 ) -> str:
     """Return cached offline Three.js WebGL 3D brain HTML.
 
